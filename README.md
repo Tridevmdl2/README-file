@@ -74,7 +74,7 @@ To become a skilled cybersecurity professional and build useful technology proje
 
 ## 🌐 Find Me
 
-- 💻 GitHub: [@Tridevmdl2](https://github.com/Tridevmdl2)
+- 💻 GitHub: [@Tridevmdl](https://github.com/TridevMdl)
 
 ---
 
